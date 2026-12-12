@@ -1,0 +1,22 @@
+﻿# Build folders
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+build/
+out/
+
+# Visual Studio files
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.tlog
+*.lastbuildstate
+*.obj
+*.ilk
+*.pdb
+*.exe
+*.out
+*.log
